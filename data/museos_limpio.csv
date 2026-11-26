@@ -1,0 +1,168 @@
+nombre,tipo,estado,municipio_localidad,codigo_postal,condicion,zona_postal
+Museo Regional de Historia de Aguascalientes,museo regional,Aguascalientes,Aguascalientes,20000,abierto,20
+"Museo Histórico Regional, Ex Cuartel de la Compañía Fija",museo regional,Baja California,Ensenada,22800,abierto,22
+Museo de Sitio de Campo Alaska,museo local,Baja California,Tecate,21510,abierto,21
+Museo de la Misión de Nuestra Señora de Guadalupe del Norte,museo local,Baja California,Francisco Zarco (Valle De Guadalupe),22750,abierto,22
+Museo de las Misiones de Baja California,museo local,Baja California Sur,Loreto,23880,abierto,23
+Sala Introductoria a la Zona Arqueológica de Sierra de San Francisco,sala introductoria,Baja California Sur,San Francisco De La Sierra,23930,abierto,23
+Museo Regional de Antropología e Historia de Baja California Sur,museo regional,Baja California Sur,La Paz,23000,abierto,23
+Museo El Boleo,museo local,Baja California Sur,Mulegé,23920,abierto,23
+"Museo Arqueológico de Campeche, Fuerte de San Miguel",museo local,Campeche,San Francisco De Campeche,24039,abierto,24
+Museo Arqueológico del Camino Real de Hecelchakán,museo local,Campeche,Hecelchakán,24800,abierto,24
+"Museo de la Arquitectura Maya, Baluarte de la Soledad",museo local,Campeche,San Francisco De Campeche,24000,abierto,24
+Museo de Arqueología Subacuática - Reducto de San José el Alto,museo local,Campeche,San Francisco De Campeche,24026,abierto,24
+Sala Introductoria a la Zona Arqueológica de Edzná,sala introductoria,Campeche,San Francisco De Campeche,97624,abierto,97
+Museo de Sitio de Calakmul,museo de sitio arqueológico,Campeche,Calakmul,24477,abierto,24
+Sala Introductoria a la Zona Arqueológica de Lagartero,sala introductoria,Chiapas,La Trinitaria,30160,cerrado,30
+"Museo de los Altos de Chiapas, Ex Convento de Santo Domingo de Guzmán",otro,Chiapas,San Cristóbal De Las Casas,29220,abierto,29
+Museo Arqueológico de Comitán,museo local,Chiapas,Comitán De Domínguez,30000,abierto,30
+Museo Arqueológico del Soconusco,museo local,Chiapas,Tapachula,30700,abierto,30
+Museo de Sitio de Toniná,museo de sitio arqueológico,Chiapas,Las Margaritas (Santa Margarita),29950,abierto,29
+"Museo de Sitio de Palenque, Alberto Ruz L’Huillier",museo de sitio arqueológico,Chiapas,Palenque,29960,abierto,29
+Sala Introductoria al Sitio de Camino Iglesia Vieja,sala introductoria,Chiapas,Tonalá,30514,abierto,30
+Sala Introductoria a la Zona Arqueológica de Tenam Puente,sala introductoria,Chiapas,Comitán De Domínguez,30100,abierto,30
+Museo Regional de Chiapas,museo regional,Chiapas,Tuxtla Gutiérrez,29000,abierto,29
+"Museo de la Revolución en la Frontera, Ex Aduana de Ciudad Juárez",otro,Chihuahua,Juárez,32000,abierto,32
+Museo de las Culturas del Norte,museo de sitio arqueológico,Chihuahua,Casas Grandes,31850,abierto,31
+Sala Introductoria a la Zona Arqueológica de las Cuarenta Casas,sala introductoria,Chihuahua,Madera,31950,abierto,31
+Museo del Templo Mayor,museo de sitio arqueológico,Ciudad De México,Cuauhtémoc,6060,abierto,06
+Museo de Sitio de Cuicuilco,museo de sitio arqueológico,Ciudad De México,Tlalpan,14030,abierto,14
+Museo Nacional de Antropología,otro,Ciudad De México,Miguel Hidalgo,11560,abierto,11
+Museo de Sitio de Tlatelolco,museo de sitio arqueológico,Ciudad De México,Cuauhtémoc,6900,abierto,06
+Sala Introductoria a la Zona Arqueológica de Mixcoac,sala introductoria,Ciudad De México,Benito Juárez,3800,abierto,03
+"Museo Nacional de Historia, Castillo de Chapultepec",otro,Ciudad De México,Miguel Hidalgo,11580,abierto,11
+Museo Nacional de las Intervenciones,otro,Ciudad De México,Coyoacán,4120,abierto,04
+Museo Nacional de las Culturas del Mundo,otro,Ciudad De México,Cuauhtémoc,6000,abierto,06
+"Centro Comunitario Culhuacán, Ex Convento de San Juan Evangelista",otro,Ciudad De México,Iztapalapa,9800,abierto,09
+Museo de El Carmen,museo local,Ciudad De México,Álvaro Obregón,1000,abierto,01
+"Galería de Historia, Museo del Caracol",museo local,Ciudad De México,Miguel Hidalgo,11580,abierto,11
+Museo Casa Carranza,otro,Ciudad De México,Cuauhtémoc,6500,abierto,06
+Antigua Ermita Vasco de Quiroga,otro,Ciudad De México,Álvaro Obregón,1210,abierto,01
+Museo Regional de La Laguna,museo regional,Coahuila,Torreón,27000,abierto,27
+Zona Paleontológica Rincón Colorado,otro,Coahuila,General Zepeda,25970,abierto,25
+Museo Regional de Historia de Colima,museo regional,Colima,Colima,28000,abierto,28
+Museo de Sitio de La Ferrería,museo de sitio arqueológico,Durango,Durango,34330,abierto,34
+Museo del Centro INAH Durango,museo local,Durango,Durango,34070,abierto,34
+Museo de Sitio de Teotihuacán,museo de sitio arqueológico,Estado De México,Teotihuacán De Arista,55800,abierto,55
+"Museo de la Escultura Mexica, Eusebio Dávalos Hurtado",museo de sitio arqueológico,Estado De México,Tlalnepantla De Baz,54130,abierto,54
+Ex Convento de Oxtotipac,otro,Estado De México,Otumba,55900,abierto,55
+Museo Nacional del Virreinato,otro,Estado De México,Tepotzotlán,54600,abierto,54
+Museo Ex Convento de Acolman,museo local,Estado De México,Acolman,55870,abierto,55
+Museo Prehistórico de Tepexpan,museo de sitio arqueológico,Estado De México,Acolman,55884,abierto,55
+Museo de Sitio de Chimalhuacán,museo de sitio arqueológico,Estado De México,Chimalhuacán,53360,abierto,53
+"Museo de los Murales Teotihuacanos, Beatriz de la Fuente",museo de sitio arqueológico,Estado De México,San Martín De Las Pirámides,55800,abierto,55
+"Museo Xolotl, San Bartolo Tenayuca",museo de sitio arqueológico,Estado De México,Tlalnepantla De Baz,54150,abierto,54
+Sala Introductoria a la Zona Arqueológica de Malinalco,sala introductoria,Estado De México,Malinalco,52440,abierto,52
+"Centro Comunitario Ecatepec, Casa de Morelos",otro,Estado De México,Ecatepec De Morelos,55000,abierto,55
+Museo de la Grandeza Teotihuacana,museo de sitio arqueológico,Estado De México,Teotihuacán De Arista,55800,abierto,55
+"Museo Regional de Guanajuato, Alhóndiga de Granaditas",museo regional,Guanajuato,Guanajuato,36000,abierto,36
+"Museo Ex Convento Agustino de San Pablo, Yuriria",museo local,Guanajuato,Yuririra,38940,abierto,38
+Museo Casa del Dr. José María Luis Mora,museo local,Guanajuato,Comonfort,38200,abierto,38
+"Museo Histórico Casa de Hidalgo, La Francia Chiquita",otro,Guanajuato,San Felipe,37600,abierto,37
+"Museo Histórico Curato de Dolores, Casa de Hidalgo",otro,Guanajuato,Dolores Hidalgo Cuna De La Independencia Nacional,37800,abierto,37
+Museo Histórico Casa de Allende,otro,Guanajuato,San Miguel De Allende,37700,abierto,37
+Museo de Sitio de la Zona Arqueológica de Arroyo Seco,museo de sitio arqueológico,Guanajuato,Victoria,37965,abierto,37
+Museo Regional de Guerrero,museo regional,Guerrero,Chilpancingo De Los Bravo,39000,abierto,39
+Museo Guillermo Spratling,museo local,Guerrero,Taxco De Alarcón,40200,abierto,40
+"Museo Histórico de Acapulco, Fuerte de San Diego",otro,Guerrero,Acapulco De Juárez,39300,abierto,39
+Museo de Sitio de la Zona Arqueológica de La Soledad de Maciel,museo de sitio arqueológico,Guerrero,Petatlán,40831,abierto,40
+Museo de Sitio de Cuetlajuchitlán,museo de sitio arqueológico,Guerrero,Huitzuco De Los Figuero,40143,abierto,40
+Museo de Sito de Ixcateopan,museo de sitio arqueológico,Guerrero,Ixcateopan De Cuauhtémoc,40430,abierto,40
+Sala Introductoria a la Zona Arqueológica de Tehuacalco,sala introductoria,Guerrero,Chilpancingo De Los Bravo,39000,abierto,39
+Sala Introductoria a la Zona Arqueológica de La Organera Xochipala,sala introductoria,Guerrero,Eduardo Neri,40185,abierto,40
+Sala Introductoria a la Zona Arqueológica de Palma Sola,sala introductoria,Guerrero,Acapulco De Juárez,39510,abierto,39
+Ex Convento de Actopan (San Nicolás de Tolentino),museo local,Hidalgo,Actopan,42050,abierto,42
+"Museo de la Fotografía, Fototeca Nacional",museo local,Hidalgo,Pachuca De Soto,42000,abierto,42
+"Museo Arqueológico de Tepeapulco, Ex Convento de Tepeapulco",museo local,Hidalgo,Tepeapulco,43970,abierto,43
+"Museo de Sitio de Tula, Jorge R. Acosta",museo de sitio arqueológico,Hidalgo,Tula De Allende,42900,abierto,42
+Museo Guadalupe Mastache,museo local,Hidalgo,Tula De Allende,42800,cerrado,42
+Sala Introductoria a la Zona Arqueológica de Pahñü,sala introductoria,Hidalgo,Tecozautla,42460,abierto,42
+Sala de Exposiciones del Ex Convento de Epazoyucan (San Andrés Apóstol),otro,Hidalgo,Epazoyucan,43580,abierto,43
+Sala de Exposiciones del Centro INAH Hidalgo,otro,Hidalgo,Pachuca De Soto,42050,abierto,42
+Museo Regional de Guadalajara,museo regional,Jalisco,Guadalajara,44100,abierto,44
+Museo Aqueológico de Ciudad Guzmán,museo local,Jalisco,Zapotlán El Grande,49000,abierto,49
+Museo del Cuale,museo local,Jalisco,Puerto Vallarta,48300,cerrado,48
+"Museo de los Altos de Jalisco, Casa Agustín Rivera",museo local,Jalisco,Lagos De Moreno,47400,abierto,47
+Casa de Cultura Ex Hospital de Indios (Hospitalito de Indios),otro,Jalisco,Teocaltiche Jalisco,47200,abierto,47
+"Museo Regional Michoacano, Dr. Nicolás León Calderón",museo regional,Michoacán,Morelia,58000,abierto,58
+Ex Convento de Santa María Magdalena Cuitzeo,museo local,Michoacán,Cuitzeo Del Porvenir,58840,abierto,58
+Sala Introductoria a la Zona Arqueológica de Huandacareo,sala introductoria,Michoacán,Huandacareo,58820,abierto,58
+Sala Introductoria a la Zona Arqueológica de Tingambato,sala introductoria,Michoacán,Tingambato,60290,abierto,60
+Sala de exposiciones del Centro INAH Michoacán,otro,Michoacán,Morelia,58000,abierto,58
+Museo de Artes y Oficios de Pátzcuaro,museo local,Michoacán,Pátzcuaro,61600,abierto,61
+Museo y Archivo Histórico Casa de Morelos,otro,Michoacán,Morelia,58000,abierto,58
+"Museo de Sitio de las Yácatas, Zona Arqueológica de Tzintzuntzan",museo de sitio arqueológico,Michoacán,Tzintzuntzan,58440,abierto,58
+Sala Introductoria a la zona Arqueológica de San Felipe de los Alzati,sala introductoria,Michoacán,Zitácuaro,61529,abierto,61
+"Museo Regional de los Pueblos de Morelos, Palacio de Cortés",museo regional,Morelos,Cuernavaca,62000,abierto,62
+Museo Etnobotánico y Museo de la Medicina Tradicional,museo local,Morelos,Cuernavaca,62440,abierto,62
+"Museo Histórico de Cuautla, Casa de Morelos",otro,Morelos,Cuautla,62740,abierto,62
+Museo de Sitio de Xochicalco,museo de sitio arqueológico,Morelos,Temixco Micatlán,62609,abierto,62
+Museo de Sitio de Coatetelco,museo de sitio arqueológico,Morelos,Coatetelco,62606,abierto,62
+"Museo y Centro de Documentación, Ex Convento de Tepoztlán",otro,Morelos,Tepoztlán,62520,abierto,62
+Sala Introductoria a la Zona Arqueológica Las Pilas,sala introductoria,Morelos,Jonacatepec,62930,abierto,62
+Museo Chalcatzingo,museo de sitio arqueológico,Morelos,Chalcatzingo,62977,abierto,62
+Museo Regional de Nayarit,museo regional,Nayarit,Tepic,63000,abierto,63
+Museo de Compostela,museo local,Nayarit,Compostela,63703,abierto,63
+Sala Introductoria a la Zona Arqueológica de Ixtlán del Río,sala introductoria,Nayarit,Ixtlán Del Río,63944,abierto,63
+"Museo Regional de Nuevo León, Ex Obispado",museo regional,Nuevo León,Monterrey,64060,abierto,64
+Sala Introductoria a la Zona Arqueológica de Boca de Potrerillos,sala introductoria,Nuevo León,Mina,65116,abierto,65
+Museo de Sitio de Monte Albán,museo de sitio arqueológico,Oaxaca,Santa Cruz Xoxocotlán,68000,abierto,68
+"Museo de las Culturas de Oaxaca, Ex Convento de Santo Domingo",museo regional,Oaxaca,Oaxaca De Juárez,68000,abierto,68
+Sala Homenaje a Juárez,museo local,Oaxaca,Guelatao De Juárez,68770,cerrado,68
+Museo del Ex Convento de Yanhuitlán,museo local,Oaxaca,Santo Domingo Yanhuitlán,69960,abierto,69
+Museo Casa de Juárez,otro,Oaxaca,Oaxaca De Juárez,68000,abierto,68
+Museo Regional de Puebla,museo regional,Puebla,Heroica Puebla De Zaragoza,72270,abierto,72
+Museo de Sitio de Cantona,museo de sitio arqueológico,Puebla,Tepeyahualco De Hidalgo,73990,abierto,73
+Museo de Sitio Teteles de Santo Nombre,museo de sitio arqueológico,Puebla,Tetela De Ocampo,75689,abierto,75
+Museo de Sitio de Tehuacan,museo de sitio arqueológico,Puebla,Tehuacán,75859,abierto,75
+"Museo de la Evangelización, Ex Convento de Huejotzingo",museo local,Puebla,Huejotzingo,74160,abierto,74
+Museo del Valle de Tehuacán,museo local,Puebla,Tehuacán,75700,abierto,75
+Museo del Fuerte de Guadalupe,otro,Puebla,Heroica Puebla De Zaragoza,72270,abierto,72
+Casa del Dean,otro,Puebla,Heroica Puebla De Zaragoza,72000,abierto,72
+Museo del Fuerte de Loreto,otro,Puebla,Heroica Puebla De Zaragoza,72720,abierto,72
+Museo de Arte Religioso de Santa Mónica,otro,Puebla,Heroica Puebla De Zaragoza,72000,abierto,72
+Museo de Sitio de Cholula,museo de sitio arqueológico,Puebla,San Pedro Cholula,72778,abierto,72
+Museo Regional de Querétaro,museo regional,Querétaro,Querétaro,76000,abierto,76
+Museo de Sitio de El Cerrito,museo de sitio arqueológico,Querétaro,Corregidora,76900,abierto,76
+Museo Maya de Cancún,museo local,Quintana Roo,Cancún,77500,abierto,77
+Museo de la Costa Oriental,museo de sitio arqueológico,Quintana Roo,Tulum,77764,abierto,77
+Museo Histórico de la Ciudad de Felipe Carrillo Puerto,otro,Quintana Roo,Felipe Carrillo Puerto,77200,abierto,77
+Museo Regional Potosino,museo regional,San Luis Potosí,San Luis Potosí,78000,abierto,78
+Sala Introductoria a la Zona Arqueológica de Las Labradas,sala introductoria,Sinaloa,San Ignacio,82910,abierto,82
+Museo Arqueológico de Mazatlán,museo local,Sinaloa,Mazatlán,82000,abierto,82
+Museo Regional de Sonora,museo regional,Sonora,Hermosillo,83080,abierto,83
+Museo de Sitio de Trincheras,museo de sitio arqueológico,Sonora,Trincheras,83930,abierto,83
+Museo de la Sierra de Oxolotán,museo local,Tabasco,Tacotalpa,86890,abierto,86
+Museo de Sitio de Comalcalco,museo de sitio arqueológico,Tabasco,Comalcalco,86357,abierto,86
+Museo de Sitio de La Venta,museo de sitio arqueológico,Tabasco,Huimanguillo,86410,abierto,86
+Museo de Sitio de Pomoná,museo de sitio arqueológico,Tabasco,Tenosique De Pino Suárez,86901,abierto,86
+Museo de la Cultura Huasteca,museo local,Tamaulipas,Tampico,89050,abierto,89
+"Museo Regional de Tlaxcala, Ex convento de San Francisco",museo regional,Tlaxcala,Tlaxcala,90000,abierto,90
+Museo de Sitio de Xochitécatl,museo de sitio arqueológico,Tlaxcala,Nativitas,90712,abierto,90
+Museo de Sitio de Cacaxtla,museo de sitio arqueológico,Tlaxcala,Nativitas,90710,abierto,90
+Museo de Sitio de Ocotelulco,museo de sitio arqueológico,Tlaxcala,Totolac,90165,abierto,90
+Museo de Sitio de Tecoaque,museo de sitio arqueológico,Tlaxcala,Calpulalpan,90222,abierto,90
+Museo de Sitio de Tizatlán,museo de sitio arqueológico,Tlaxcala,Tlaxcala,90100,abierto,90
+Sala de Exposición de San Francisco Tepeyanco,otro,Tlaxcala,Tepeyanco,90180,abierto,90
+Ex Convento de Nuesta Señora de las Nieves,otro,Tlaxcala,Totolac,90160,abierto,90
+Museo de Sitio de Tres Zapotes,museo de sitio arqueológico,Veracruz,Santiago Tuxtla,95839,abierto,95
+Museo de Sitio Castillo de Teayo,museo de sitio arqueológico,Veracruz,Castillo De Teayo,92940,abierto,92
+Museo de Sitio de San Lorenzo Tenochtitlán,museo de sitio arqueológico,Veracruz,Texistepec,93780,abierto,93
+Museo Baluarte de Santiago,museo local,Veracruz,Veracruz,91700,cerrado,91
+Museo del Fuerte de San Juan de Ulúa,museo local,Veracruz,Veracruz,91891,abierto,91
+Museo Tuxteco,museo local,Veracruz,Santiago Tuxtla,95830,abierto,95
+Museo Regional de Palmillas,museo local,Veracruz,Yanga,94939,abierto,94
+Museo de Sitio de El Zapotal,museo de sitio arqueológico,Veracruz,Ignacio De La Llave,95240,abierto,95
+Museo de Sitio de Cempoala,museo de sitio arqueológico,Veracruz,Úrsulo Galván,91960,abierto,91
+Museo de Sitio de Higueras,museo de sitio arqueológico,Veracruz,Vega De Alatorre,93965,abierto,93
+Museo de Sitio de El Tajín,museo de sitio arqueológico,Veracruz,Papantla,93479,abierto,93
+"Museo Regional de Yucatán, Palacio Cantón",museo regional,Yucatán,Mérida,97000,abierto,97
+"Pinacoteca del Estado, Juan Gamboa Guzmán",museo local,Yucatán,Mérida,97000,abierto,97
+Museo de Sitio de Uxmal,museo de sitio arqueológico,Yucatán,Santa Elena,97890,abierto,97
+Museo de Historia Ateneo Peninsular,otro,Yucatán,Mérida,97000,abierto,97
+Gran Museo de Chichén Itzá,museo de sitio arqueológico,Yucatán,Tinum,97750,abierto,97
+Museo Arqueológico del Puuc,museo de sitio arqueológico,Yucatán,Santa Elena,97894,abierto,97
+Museo de Sitio Ichkaantijoo,museo de sitio arqueológico,Yucatán,Mérida,97310,abierto,97
+"Museo de Sitio de Alta Vista, Chalchihuites",museo de sitio arqueológico,Zacatecas,Chalchihuites,99260,abierto,99
+"Museo de Guadalupe, Zacatecas",museo regional,Zacatecas,Guadalupe,98600,abierto,98
+Museo de Sitio de La Quemada,museo de sitio arqueológico,Zacatecas,Villanueva,99500,abierto,99

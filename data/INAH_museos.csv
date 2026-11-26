@@ -1,0 +1,168 @@
+﻿consecutivo,nombre,tipo,estado,municipio_localidad,colonia,calle,numero_exterior,numero_interior,codigo_postal,condicion,url
+1,Museo Regional de Historia de Aguascalientes,Museo regional,Aguascalientes,Aguascalientes,Centro,Venustiano Carranza,118,S/N,20000,abierto,https://lugares.inah.gob.mx/es/node/4522
+2,"Museo Histórico Regional, Ex Cuartel de la Compañía Fija",Museo regional,Baja California,Ensenada,Centro,Gastelum,S/N,S/N,22800,abierto,https://lugares.inah.gob.mx/es/node/4260
+3,Museo de Sitio de Campo Alaska,Museo local,Baja California,Tecate,La Rumorosa,Circuito Alaska,S/N,S/N,21510,abierto,https://lugares.inah.gob.mx/es/node/4547
+4,Museo de la Misión de Nuestra Señora de Guadalupe del Norte,Museo local,Baja California,Francisco Zarco (Valle de Guadalupe),Valle de Guadalupe,Tercera,S/N,S/N,22750,abierto,https://lugares.inah.gob.mx/es/node/4548
+5,Museo de las Misiones de Baja California,Museo local,Baja California Sur,Loreto,Centro,Salvatierra,16,S/N,23880,abierto,https://lugares.inah.gob.mx/es/node/4508
+6,Sala Introductoria a la Zona Arqueológica de Sierra de San Francisco,Sala introductoria,Baja California Sur,San Francisco de la Sierra,San Francisco de la Sierra,Avenida Profesor Gilberto Valdivia Peña,S/N,S/N,23930,abierto,https://lugares.inah.gob.mx/es/node/4698
+7,Museo Regional de Antropología e Historia de Baja California Sur,Museo regional,Baja California Sur,La Paz,Zona Central,Ignacio Manuel Altamirano,S/N,S/N,23000,abierto,https://lugares.inah.gob.mx/es/node/4523
+8,Museo El Boleo,Museo local,Baja California Sur,Mulegé,Mesa Francia,Jean Mitchell Cousteaur y Luis Pasteur,S/N,S/N,23920,abierto,https://lugares.inah.gob.mx/es/node/6411
+9,"Museo Arqueológico de Campeche, Fuerte de San Miguel",Museo local,Campeche,San Francisco de Campeche,Buenavista,Escénica,S/N,S/N,24039,abierto,https://lugares.inah.gob.mx/es/node/4261
+10,Museo Arqueológico del Camino Real de Hecelchakán,Museo local,Campeche,Hecelchakán,Barrio de la Conquista,Calle 18 y 20,S/N,S/N,24800,abierto,https://lugares.inah.gob.mx/es/node/4263
+11,"Museo de la Arquitectura Maya, Baluarte de la Soledad",Museo local,Campeche,San Francisco de Campeche,Centro,"8, entre 57 y 59",S/N,S/N,24000,abierto,https://lugares.inah.gob.mx/es/node/4262
+12,Museo de Arqueología Subacuática - Reducto de San José el Alto,Museo local,Campeche,San Francisco de Campeche,San José el Alto,Calle 5 por Avenida Francisco Morazán,S/N,S/N,24026,abierto,https://lugares.inah.gob.mx/es/node/4264
+13,Sala Introductoria a la Zona Arqueológica de Edzná,Sala introductoria,Campeche,San Francisco de Campeche,Uzahzil-Edzná (Nohyaxché),Campeche - Edzná Km. 55,S/N,S/N,97624,abierto,https://lugares.inah.gob.mx/es/node/4697
+14,Museo de Sitio de Calakmul,Museo de sitio arqueológico,Campeche,Calakmul,Calakmul,"Carretera Conhuas - Calakmul, Kilómetro 20",S/N,S/N,24477,abierto,https://lugares.inah.gob.mx/es/node/4696
+15,Sala Introductoria a la Zona Arqueológica de Lagartero,Sala introductoria,Chiapas,La Trinitaria,La Trinitaria,A Ejido Cristóbal Colón Km. 11 + 400,S/N,S/N,30160,cerrado,https://lugares.inah.gob.mx/es/node/4695
+16,"Museo de los Altos de Chiapas, Ex Convento de Santo Domingo de Guzmán",Centro comunitario,Chiapas,San Cristóbal de Las Casas,Barrio del Cerillo,Calzada Lázaro Cárdenas,S/N,S/N,29220,abierto,https://lugares.inah.gob.mx/es/node/4267
+17,Museo Arqueológico de Comitán,Museo local,Chiapas,Comitán de Domínguez,"Centro, Barrio de Sto. Domingo",1a. Calle Sur Oriente esquina 2a. Avenida Oriente Sur,S/N,S/N,30000,abierto,https://lugares.inah.gob.mx/es/node/4265
+18,Museo Arqueológico del Soconusco,Museo local,Chiapas,Tapachula,Centro,Octava Avenida Norte,24,S/N,30700,abierto,https://lugares.inah.gob.mx/es/node/4266
+19,Museo de Sitio de Toniná,Museo de sitio arqueológico,Chiapas,Las Margaritas (Santa Margarita),Ocosingo,Carretera Ocosingo - Toniná Km. 10,S/N,S/N,29950,abierto,https://lugares.inah.gob.mx/es/node/4294
+20,"Museo de Sitio de Palenque, Alberto Ruz L’Huillier",Museo de sitio arqueológico,Chiapas,Palenque,Palenque,Carretera Palenque - Ruinas km. 5,S/N,S/N,29960,abierto,https://lugares.inah.gob.mx/es/node/4293
+21,Sala Introductoria al Sitio de Camino Iglesia Vieja,Sala introductoria,Chiapas,Tonalá,Iglesia Vieja,Carretera Tonalá - Ariaga km.10,S/N,S/N,30514,abierto,https://lugares.inah.gob.mx/es/node/4702
+22,Sala Introductoria a la Zona Arqueológica de Tenam Puente,Sala introductoria,Chiapas,Comitán de Domínguez,Francisco Saravia,"Carretera federal, Comitán - La trinitaria Km. 190",S/N,S/N,30100,abierto,https://lugares.inah.gob.mx/es/node/4524
+23,Museo Regional de Chiapas,Museo regional,Chiapas,Tuxtla Gutiérrez,Parque Madero,Calzada de las Personas Ilustres,S/N,S/N,29000,abierto,https://lugares.inah.gob.mx/es/node/4244
+24,"Museo de la Revolución en la Frontera, Ex Aduana de Ciudad Juárez",Museo de sitio histórico,Chihuahua,Juárez,Centro,16 de Septiembre esquina A. Juárez,S/N,S/N,32000,abierto,https://lugares.inah.gob.mx/es/node/4268
+25,Museo de las Culturas del Norte,Museo de sitio arqueológico,Chihuahua,Casas Grandes,Centro,Allende,S/N,S/N,31850,abierto,https://lugares.inah.gob.mx/es/node/4295
+26,Sala Introductoria a la Zona Arqueológica de las Cuarenta Casas,Sala introductoria,Chihuahua,Madera,Cuarenta Casas,Carretera Ciudad Madera - Mesa del Huracán km. 42.5,S/N,S/N,31950,abierto,https://lugares.inah.gob.mx/es/node/4693
+27,Museo del Templo Mayor,Museo de sitio arqueológico,Ciudad de México,Cuauhtémoc,Centro Histórico,Seminario,8,S/N,6060,abierto,https://lugares.inah.gob.mx/es/node/4236
+28,Museo de Sitio de Cuicuilco,Museo de sitio arqueológico,Ciudad de México,Tlalpan,Isidro Fabela,Insurgentes Sur esquina Periférico,S/N,S/N,14030,abierto,https://lugares.inah.gob.mx/es/node/4296
+29,Museo Nacional de Antropología,Museo nacional,Ciudad de México,Miguel Hidalgo,Chapultepec Polanco,Paseo de la Reforma esquina Calzada Gandhi,S/N,S/N,11560,abierto,https://lugares.inah.gob.mx/es/node/4237
+30,Museo de Sitio de Tlatelolco,Museo de sitio arqueológico,Ciudad de México,Cuauhtémoc,"Nonoalco - Tlatelolco, tercera sección","Eje Central Lázaro Cárdenas, esquina Flores Magón",S/N,S/N,6900,abierto,https://lugares.inah.gob.mx/es/node/4533
+31,Sala Introductoria a la Zona Arqueológica de Mixcoac,Sala introductoria,Ciudad de México,Benito Juárez,San Pedro de los Pinos,Pirámide,7,S/N,3800,abierto,https://lugares.inah.gob.mx/es/node/4692
+32,"Museo Nacional de Historia, Castillo de Chapultepec",Museo nacional,Ciudad de México,Miguel Hidalgo,San Miguel Chapultepec,Bosque de Chapultepec,S/N,S/N,11580,abierto,https://lugares.inah.gob.mx/es/node/4682
+33,Museo Nacional de las Intervenciones,Museo nacional,Ciudad de México,Coyoacán,San Diego Churubusco,20 de Agosto esquina General Anaya,S/N,S/N,4120,abierto,https://lugares.inah.gob.mx/es/node/4235
+34,Museo Nacional de las Culturas del Mundo,Museo nacional,Ciudad de México,Cuauhtémoc,Centro Histórico Área 1,Moneda,13,S/N,6000,abierto,https://lugares.inah.gob.mx/es/node/4238
+35,"Centro Comunitario Culhuacán, Ex Convento de San Juan Evangelista",Centro comunitario,Ciudad de México,Iztapalapa,Culhuacan,Morelos,10,S/N,9800,abierto,https://lugares.inah.gob.mx/es/node/4326
+36,Museo de El Carmen,Museo local,Ciudad de México,Álvaro Obregón,San Ángel,Avenida Revolución,4 y 6,S/N,1000,abierto,https://lugares.inah.gob.mx/es/node/4241
+37,"Galería de Historia, Museo del Caracol",Museo local,Ciudad de México,Miguel Hidalgo,San Miguel Chapultepec,Rampa de acceso al Castillo de Chapultepec,S/N,S/N,11580,abierto,https://lugares.inah.gob.mx/es/node/4240
+38,Museo Casa Carranza,Museo de sitio histórico,Ciudad de México,Cuauhtémoc,Cuauhtémoc,Río Lerma esquina Amazonas,35,S/N,6500,abierto,https://lugares.inah.gob.mx/es/node/4681
+39,Antigua Ermita Vasco de Quiroga,Centro comunitario,Ciudad de México,Álvaro Obregón,Lomas de Santa Fe,Industrias Militares de SEDENA,S/N,S/N,1210,abierto,https://lugares.inah.gob.mx/es/node/6413
+40,Museo Regional de La Laguna,Museo regional,Coahuila,Torreón,Centro,Avenida Benito Juárez,S/N,S/N,27000,abierto,https://lugares.inah.gob.mx/es/node/4242
+41,Zona Paleontológica Rincón Colorado,Espacio interpretativo,Coahuila,General Zepeda,Rincón Colorado,Saltillo - Torreón Km. 43.5,S/N,S/N,25970,abierto,https://lugares.inah.gob.mx/es/node/4694
+42,Museo Regional de Historia de Colima,Museo regional,Colima,Colima,Centro Histórico,Portal Morelos,1,S/N,28000,abierto,https://lugares.inah.gob.mx/es/node/4243
+43,Museo de Sitio de La Ferrería,Museo de sitio arqueológico,Durango,Durango,Ejido 4 de octubre (La Ferrería),Carretera a Sebastián Lerdo de Tejada Km. 15,S/N,S/N,34330,abierto,https://lugares.inah.gob.mx/es/node/4297
+44,Museo del Centro INAH Durango,Museo local,Durango,Durango,Silvestre Dorador,16 de septiembre,130,S/N,34070,abierto,https://lugares.inah.gob.mx/es/node/4701
+45,Museo de Sitio de Teotihuacán,Museo de sitio arqueológico,Estado de México,Teotihuacán de Arista,Teotihuacán,Ecatepec - Pirámides Km. 22 + 600,S/N,S/N,55800,abierto,https://lugares.inah.gob.mx/es/node/4506
+46,"Museo de la Escultura Mexica, Eusebio Dávalos Hurtado",Museo de sitio arqueológico,Estado de México,Tlalnepantla de Baz,Pueblo de Santa Cecilia Acatitlám,Tepozteco,S/N,S/N,54130,abierto,https://lugares.inah.gob.mx/es/node/4298
+47,Ex Convento de Oxtotipac,Sala de exposiciones,Estado de México,Otumba,Otumba,Oxtotipac,S/N,S/N,55900,abierto,https://lugares.inah.gob.mx/es/node/4684
+48,Museo Nacional del Virreinato,Museo nacional,Estado de México,Tepotzotlán,Barrio San Martín,Hidalgo,99,S/N,54600,abierto,https://lugares.inah.gob.mx/es/node/4239
+49,Museo Ex Convento de Acolman,Museo local,Estado de México,Acolman,Centro,Calzada de los Agustinos,S/N,S/N,55870,abierto,https://lugares.inah.gob.mx/es/node/4521
+50,Museo Prehistórico de Tepexpan,Museo de sitio arqueológico,Estado de México,Acolman,Anáhuac,México - Teotihuacan Km. 32,S/N,S/N,55884,abierto,https://lugares.inah.gob.mx/es/node/4301
+51,Museo de Sitio de Chimalhuacán,Museo de sitio arqueológico,Estado de México,Chimalhuacán,San Andrés,Los Pochotes,S/N,S/N,53360,abierto,https://lugares.inah.gob.mx/es/node/4300
+52,"Museo de los Murales Teotihuacanos, Beatriz de la Fuente",Museo de sitio arqueológico,Estado de México,San Martín de las Pirámides,Teotihuacán,"Ecatepec - Pirámides, Circuito Paseo de los Dioses Km. 22 + 600",S/N,S/N,55800,abierto,https://lugares.inah.gob.mx/es/node/4299
+53,"Museo Xolotl, San Bartolo Tenayuca",Museo de sitio arqueológico,Estado de México,Tlalnepantla de Baz,San Bartolo Tenayuca,Quetzalcoatl,S/N,S/N,54150,abierto,https://lugares.inah.gob.mx/es/node/4515
+54,Sala Introductoria a la Zona Arqueológica de Malinalco,Sala introductoria,Estado de México,Malinalco,Santa Mónica,Amajac,S/N,S/N,52440,abierto,https://lugares.inah.gob.mx/es/node/4704
+55,"Centro Comunitario Ecatepec, Casa de Morelos",Centro comunitario,Estado de México,Ecatepec de Morelos,San Juan Alcahuacán,México - Pachuca Km. 23.5,S/N,S/N,55000,abierto,https://lugares.inah.gob.mx/es/node/4234
+56,Museo de la Grandeza Teotihuacana,Museo de sitio arqueológico,Estado de México,Teotihuacán de Arista,Teotihuacán,Ecatepec - Pirámides Km. 22 + 600,S/N,S/N,55800,abierto,https://lugares.inah.gob.mx/es/node/6795
+57,"Museo Regional de Guanajuato, Alhóndiga de Granaditas",Museo regional,Guanajuato,Guanajuato,Centro,Mendizábal,6,S/N,36000,abierto,https://lugares.inah.gob.mx/es/node/4245
+58,"Museo Ex Convento Agustino de San Pablo, Yuriria",Museo local,Guanajuato,Yuririra,Centro,Explanada Benito Juárez,S/N,S/N,38940,abierto,https://lugares.inah.gob.mx/es/node/4535
+59,Museo Casa del Dr. José María Luis Mora,Museo local,Guanajuato,Comonfort,Centro,Mariano Arista,8,S/N,38200,abierto,https://lugares.inah.gob.mx/es/node/4690
+60,"Museo Histórico Casa de Hidalgo, La Francia Chiquita",Museo de sitio histórico,Guanajuato,San Felipe,Centro,Hidalgo,121,S/N,37600,abierto,https://lugares.inah.gob.mx/es/node/4269
+61,"Museo Histórico Curato de Dolores, Casa de Hidalgo",Museo de sitio histórico,Guanajuato,Dolores Hidalgo Cuna de la Independencia Nacional,Centro,Morelos esquina Hidalgo,1,S/N,37800,abierto,https://lugares.inah.gob.mx/es/node/4520
+62,Museo Histórico Casa de Allende,Museo de sitio histórico,Guanajuato,San Miguel de Allende,Centro,Cuna de Allende,1,S/N,37700,abierto,https://lugares.inah.gob.mx/es/node/4519
+63,Museo de Sitio de la Zona Arqueológica de Arroyo Seco,Museo de sitio arqueológico,Guanajuato,Victoria,"Comunidad de los Remedios, Cerro Grande",Carretera 110 Tramo Victoria-Tierra Blanca km 2.7,S/N,S/N,37965,abierto,https://lugares.inah.gob.mx/es/node/6339
+64,Museo Regional de Guerrero,Museo regional,Guerrero,Chilpancingo de los Bravo,Centro,Primer Congreso de Anáhuac,S/N,S/N,39000,abierto,https://lugares.inah.gob.mx/es/node/4246
+65,Museo Guillermo Spratling,Museo local,Guerrero,Taxco de Alarcón,Centro,Porfirio A. Delgado,1,S/N,40200,abierto,https://lugares.inah.gob.mx/es/node/4270
+66,"Museo Histórico de Acapulco, Fuerte de San Diego",Museo de sitio histórico,Guerrero,Acapulco de Juárez,Centro,Morelos esquina Hornitos,S/N,S/N,39300,abierto,https://lugares.inah.gob.mx/es/node/4271
+67,Museo de Sitio de la Zona Arqueológica de La Soledad de Maciel,Museo de sitio arqueológico,Guerrero,Petatlán,La Soledad de Maciel,Zihuatanejo - Acapulco desviación a Xihuacan Km. 4,S/N,S/N,40831,abierto,https://lugares.inah.gob.mx/es/node/4514
+68,Museo de Sitio de Cuetlajuchitlán,Museo de sitio arqueológico,Guerrero,Huitzuco de los Figuero,Los Querende,Cuernavaca-Acapulco Km. 181,S/N,S/N,40143,abierto,https://lugares.inah.gob.mx/es/node/4689
+69,Museo de Sito de Ixcateopan,Museo de sitio arqueológico,Guerrero,Ixcateopan de Cuauhtémoc,Centro,Calle 5 de mayo (Gral. Vicente Guerrero Saldaña),S/N,S/N,40430,abierto,https://lugares.inah.gob.mx/es/node/4688
+70,Sala Introductoria a la Zona Arqueológica de Tehuacalco,Sala introductoria,Guerrero,Chilpancingo de los Bravo,Carrizal de la Vía / La Haciendita,Camino a Tehuacalco,S/N,S/N,39000,abierto,https://lugares.inah.gob.mx/es/node/4525
+71,Sala Introductoria a la Zona Arqueológica de La Organera Xochipala,Sala introductoria,Guerrero,Eduardo Neri,Xochipala,Principal,S/N,S/N,40185,abierto,https://lugares.inah.gob.mx/es/node/4687
+72,Sala Introductoria a la Zona Arqueológica de Palma Sola,Sala introductoria,Guerrero,Acapulco de Juárez,Palma Sola,La Mora,17,S/N,39510,abierto,https://lugares.inah.gob.mx/es/node/4686
+73,Ex Convento de Actopan (San Nicolás de Tolentino),Museo local,Hidalgo,Actopan,Centro,Lerdo de Tejada,S/N,S/N,42050,abierto,https://lugares.inah.gob.mx/es/node/4505
+74,"Museo de la Fotografía, Fototeca Nacional",Museo local,Hidalgo,Pachuca de Soto,Centro,Casasola Ex convento de San Francisco de la Plaza Aniceto Ortega,S/N,S/N,42000,abierto,https://lugares.inah.gob.mx/es/node/4507
+75,"Museo Arqueológico de Tepeapulco, Ex Convento de Tepeapulco",Museo local,Hidalgo,Tepeapulco,Centro,Hidalgo,S/N,S/N,43970,abierto,https://lugares.inah.gob.mx/es/node/4504
+76,"Museo de Sitio de Tula, Jorge R. Acosta",Museo de sitio arqueológico,Hidalgo,Tula de Allende,El Salitre,Tula - Iturbe Km. 2,S/N,S/N,42900,abierto,https://lugares.inah.gob.mx/es/node/4302
+77,Museo Guadalupe Mastache,Museo local,Hidalgo,Tula de Allende,El Salitre,Tlahuelilpan - Iturbe Km. 2,S/N,S/N,42800,cerrado,https://lugares.inah.gob.mx/es/node/4303
+78,Sala Introductoria a la Zona Arqueológica de Pahñü,Sala introductoria,Hidalgo,Tecozautla,Pahñu,La Mesilla,S/N,S/N,42460,abierto,https://lugares.inah.gob.mx/es/node/4685
+79,Sala de Exposiciones del Ex Convento de Epazoyucan (San Andrés Apóstol),Sala de exposiciones,Hidalgo,Epazoyucan,Centro,Avenida Revolución,S/N,S/N,43580,abierto,https://lugares.inah.gob.mx/es/node/4502
+80,Sala de Exposiciones del Centro INAH Hidalgo,Sala de exposiciones,Hidalgo,Pachuca de Soto,Centro,Casasola,S/N,S/N,42050,abierto,https://lugares.inah.gob.mx/es/node/4705
+81,Museo Regional de Guadalajara,Museo regional,Jalisco,Guadalajara,Centro,Liceo,60,S/N,44100,abierto,https://lugares.inah.gob.mx/es/node/4247
+82,Museo Aqueológico de Ciudad Guzmán,Museo local,Jalisco,Zapotlán el Grande,Centro,Dr. Ángel González,21,S/N,49000,abierto,https://lugares.inah.gob.mx/es/node/4272
+83,Museo del Cuale,Museo local,Jalisco,Puerto Vallarta,Centro,Miramar,42,S/N,48300,cerrado,https://lugares.inah.gob.mx/es/node/4274
+84,"Museo de los Altos de Jalisco, Casa Agustín Rivera",Museo local,Jalisco,Lagos de Moreno,Centro,Pedro Moreno,499,S/N,47400,abierto,https://lugares.inah.gob.mx/es/node/4273
+85,Casa de Cultura Ex Hospital de Indios (Hospitalito de Indios),Centro comunitario,Jalisco,Teocaltiche Jalisco,Centro,Francisco I Madero,S/N,S/N,47200,abierto,https://lugares.inah.gob.mx/es/node/6415
+86,"Museo Regional Michoacano, Dr. Nicolás León Calderón",Museo regional,Michoacán,Morelia,Centro,Allende esquina Abasolo,305,S/N,58000,abierto,https://lugares.inah.gob.mx/es/node/4248
+87,Ex Convento de Santa María Magdalena Cuitzeo,Museo local,Michoacán,Cuitzeo del Porvenir,Centro,Nicolás Bravo,S/N,S/N,58840,abierto,https://lugares.inah.gob.mx/es/node/4276
+88,Sala Introductoria a la Zona Arqueológica de Huandacareo,Sala introductoria,Michoacán,Huandacareo,La Nopalera,Cuitzeo-Puruándiro Km. 16.5,S/N,S/N,58820,abierto,https://lugares.inah.gob.mx/es/node/4683
+89,Sala Introductoria a la Zona Arqueológica de Tingambato,Sala introductoria,Michoacán,Tingambato,Tercero,Tinganio,S/N,S/N,60290,abierto,https://lugares.inah.gob.mx/es/node/4703
+90,Sala de exposiciones del Centro INAH Michoacán,Sala de exposiciones,Michoacán,Morelia,Centro,Francisco I. Madero Oriente,369,S/N,58000,abierto,https://lugares.inah.gob.mx/es/node/4680
+91,Museo de Artes y Oficios de Pátzcuaro,Museo local,Michoacán,Pátzcuaro,Centro,Arciga esquina Alcantarilla,S/N,S/N,61600,abierto,https://lugares.inah.gob.mx/es/node/4275
+92,Museo y Archivo Histórico Casa de Morelos,Museo de sitio histórico,Michoacán,Morelia,Centro,Morelos Sur,323,S/N,58000,abierto,https://lugares.inah.gob.mx/es/node/4324
+93,"Museo de Sitio de las Yácatas, Zona Arqueológica de Tzintzuntzan",Museo de sitio arqueológico,Michoacán,Tzintzuntzan,Centro,Avenida Las Yácatas,S/N,S/N,58440,abierto,https://lugares.inah.gob.mx/es/node/4304
+94,Sala Introductoria a la zona Arqueológica de San Felipe de los Alzati,Sala introductoria,Michoacán,Zitácuaro,Mesa de los Alzati (Mesa de San Felipe),Camino a la Zona Arqueológica San Felipe Los Alzati - Zirahuato,S/N,S/N,61529,abierto,https://lugares.inah.gob.mx/es/node/6418
+95,"Museo Regional de los Pueblos de Morelos, Palacio de Cortés",Museo regional,Morelos,Cuernavaca,Centro,Francisco Leyva,S/N,100,62000,abierto,https://lugares.inah.gob.mx/es/node/4249
+96,Museo Etnobotánico y Museo de la Medicina Tradicional,Museo local,Morelos,Cuernavaca,Acapatzingo,Matamoros,14,S/N,62440,abierto,https://lugares.inah.gob.mx/es/node/4277
+97,"Museo Histórico de Cuautla, Casa de Morelos",Museo de sitio histórico,Morelos,Cuautla,Centro,Callejon del Castigo,3,S/N,62740,abierto,https://lugares.inah.gob.mx/es/node/4278
+98,Museo de Sitio de Xochicalco,Museo de sitio arqueológico,Morelos,Temixco Micatlán,San Agustín Tetlama,Xochicalco - Tetlama,S/N,S/N,62609,abierto,https://lugares.inah.gob.mx/es/node/4306
+99,Museo de Sitio de Coatetelco,Museo de sitio arqueológico,Morelos,Coatetelco,Centro,Amargura,S/N,S/N,62606,abierto,https://lugares.inah.gob.mx/es/node/4305
+100,"Museo y Centro de Documentación, Ex Convento de Tepoztlán",Centro comunitario,Morelos,Tepoztlán,Centro,Envila esquina No Reelección,S/N,S/N,62520,abierto,https://lugares.inah.gob.mx/es/node/4327
+101,Sala Introductoria a la Zona Arqueológica Las Pilas,Sala introductoria,Morelos,Jonacatepec,La Capilla,Cerrada Jojutla,S/N,S/N,62930,abierto,https://lugares.inah.gob.mx/es/node/6421
+102,Museo Chalcatzingo,Museo de sitio arqueológico,Morelos,Chalcatzingo,Jantetelco,Alatriste,S/N,S/N,62977,abierto,https://lugares.inah.gob.mx/es/node/4679
+103,Museo Regional de Nayarit,Museo regional,Nayarit,Tepic,Centro,Avenida México,91,S/N,63000,abierto,https://lugares.inah.gob.mx/es/node/4250
+104,Museo de Compostela,Museo local,Nayarit,Compostela,El Guayabal,Juárez esquina Zaragoza,S/N,S/N,63703,abierto,https://lugares.inah.gob.mx/es/node/4279
+105,Sala Introductoria a la Zona Arqueológica de Ixtlán del Río,Sala introductoria,Nayarit,Ixtlán del Río,Los Toriles,Guadalajara - Tepic Km. 95.6,S/N,S/N,63944,abierto,https://lugares.inah.gob.mx/es/node/4678
+106,"Museo Regional de Nuevo León, Ex Obispado",Museo regional,Nuevo León,Monterrey,Obispado,Rafael José Verger,S/N,S/N,64060,abierto,https://lugares.inah.gob.mx/es/node/4251
+107,Sala Introductoria a la Zona Arqueológica de Boca de Potrerillos,Sala introductoria,Nuevo León,Mina,Ejidos Mina y Potrerillos,Monterrey - Monclova Km. 45.9,S/N,S/N,65116,abierto,https://lugares.inah.gob.mx/es/node/4677
+108,Museo de Sitio de Monte Albán,Museo de sitio arqueológico,Oaxaca,Santa Cruz Xoxocotlán,Centro,Carretera Ignacio Bernal,S/N,S/N,68000,abierto,https://lugares.inah.gob.mx/es/node/4308
+109,"Museo de las Culturas de Oaxaca, Ex Convento de Santo Domingo",Museo regional,Oaxaca,Oaxaca de Juárez,Centro Histórico,Macedonia Alcalá,S/N,S/N,68000,abierto,https://lugares.inah.gob.mx/es/node/4252
+110,Sala Homenaje a Juárez,Museo local,Oaxaca,Guelatao de Juárez,Centro,Benito Juárez,10,S/N,68770,cerrado,https://lugares.inah.gob.mx/es/node/4280
+111,Museo del Ex Convento de Yanhuitlán,Museo local,Oaxaca,Santo Domingo Yanhuitlán,Centro,Miguel Hidalgo,S/N,S/N,69960,abierto,https://lugares.inah.gob.mx/es/node/4503
+112,Museo Casa de Juárez,Museo de sitio histórico,Oaxaca,Oaxaca de Juárez,Centro Histórico,Manuel García Vigil,609,S/N,68000,abierto,https://lugares.inah.gob.mx/es/node/4325
+113,Museo Regional de Puebla,Museo regional,Puebla,Heroica Puebla de Zaragoza,Los Fuertes,"Avenida Ejercito de Oriente, Calzada de los Fuertes",S/N,S/N,72270,abierto,https://lugares.inah.gob.mx/es/node/4253
+114,Museo de Sitio de Cantona,Museo de sitio arqueológico,Puebla,Tepeyahualco de Hidalgo,Centro,Tepeyahualco-Xonacatlá Km. 7.5,S/N,S/N,73990,abierto,https://lugares.inah.gob.mx/es/node/4511
+115,Museo de Sitio Teteles de Santo Nombre,Museo de sitio arqueológico,Puebla,Tetela de Ocampo,Teteles de Santo Nombre,Tlacotepec Km.13,S/N,S/N,75689,abierto,https://lugares.inah.gob.mx/es/node/4537
+116,Museo de Sitio de Tehuacan,Museo de sitio arqueológico,Puebla,Tehuacán,San Diego Chalma,San Isidro,S/N,S/N,75859,abierto,https://lugares.inah.gob.mx/es/node/4540
+117,"Museo de la Evangelización, Ex Convento de Huejotzingo",Museo local,Puebla,Huejotzingo,Centro,Plazuela de San Francisco,S/N,S/N,74160,abierto,https://lugares.inah.gob.mx/es/node/4282
+118,Museo del Valle de Tehuacán,Museo local,Puebla,Tehuacán,Centro,Reforma Norte,200,S/N,75700,abierto,https://lugares.inah.gob.mx/es/node/4283
+119,Museo del Fuerte de Guadalupe,Museo de sitio histórico,Puebla,Heroica Puebla de Zaragoza,Residencial de las Fuentes,Calzada de los Fuertes,S/N,S/N,72270,abierto,https://lugares.inah.gob.mx/es/node/4516
+120,Casa del Dean,Sala de exposiciones,Puebla,Heroica Puebla de Zaragoza,Centro Histórico,16 de Septiembre,505,S/N,72000,abierto,https://lugares.inah.gob.mx/es/node/4676
+121,Museo del Fuerte de Loreto,Museo de sitio histórico,Puebla,Heroica Puebla de Zaragoza,Residencial de las Fuentes,Calzada de los Fuertes,S/N,S/N,72720,abierto,https://lugares.inah.gob.mx/es/node/4517
+122,Museo de Arte Religioso de Santa Mónica,Museo de sitio histórico,Puebla,Heroica Puebla de Zaragoza,Centro Histórico,18 Poniente,103,S/N,72000,abierto,https://lugares.inah.gob.mx/es/node/4281
+123,Museo de Sitio de Cholula,Museo de sitio arqueológico,Puebla,San Pedro Cholula,Barrio de San Miguel Tianguisnahuitl,8 Norte esquina Avenida Morelos,2,S/N,72778,abierto,https://lugares.inah.gob.mx/es/node/4530
+124,Museo Regional de Querétaro,Museo regional,Querétaro,Querétaro,Centro Histórico,Corregidora Sur,3,S/N,76000,abierto,https://lugares.inah.gob.mx/es/node/4254
+125,Museo de Sitio de El Cerrito,Museo de sitio arqueológico,Querétaro,Corregidora,Emiliano Zapata,Miguel Hidalgo,S/N,S/N,76900,abierto,https://lugares.inah.gob.mx/es/node/4544
+126,Museo Maya de Cancún,Museo local,Quintana Roo,Cancún,Hotelera,Kukulcán esquina Cucumate Km. 16,S/N,S/N,77500,abierto,https://lugares.inah.gob.mx/es/node/4284
+127,Museo de la Costa Oriental,Museo de sitio arqueológico,Quintana Roo,Tulum,Parque del Jaguar Tulum,Yalku entre Tahmul y Tulum,S/N,S/N,77764,abierto,https://lugares.inah.gob.mx/es/node/6424
+128,Museo Histórico de la Ciudad de Felipe Carrillo Puerto,Museo de sitio histórico,Quintana Roo,Felipe Carrillo Puerto,Centro Histórico,Calle 68,S/N,S/N,77200,abierto,https://lugares.inah.gob.mx/es/node/6825
+129,Museo Regional Potosino,Museo regional,San Luis Potosí,San Luis Potosí,Centro histórico,Independencia esquina Galeana,S/N,S/N,78000,abierto,https://lugares.inah.gob.mx/es/node/4255
+130,Sala Introductoria a la Zona Arqueológica de Las Labradas,Sala introductoria,Sinaloa,San Ignacio,Barras de Piaxtla,Playa de San Ignacio,S/N,S/N,82910,abierto,https://lugares.inah.gob.mx/es/node/4675
+131,Museo Arqueológico de Mazatlán,Museo local,Sinaloa,Mazatlán,Centro Histórico,Sixto Ozuna esquina Venustiano Carranza,76,S/N,82000,abierto,https://lugares.inah.gob.mx/es/node/4285
+132,Museo Regional de Sonora,Museo regional,Sonora,Hermosillo,Matanza,Jesús García Final esquina Pbro. Esteban Sarmiento,S/N,S/N,83080,abierto,https://lugares.inah.gob.mx/es/node/4256
+133,Museo de Sitio de Trincheras,Museo de sitio arqueológico,Sonora,Trincheras,Cerro de Trincheras,Joaquín Murrieta esquina Calle Sonora,S/N,S/N,83930,abierto,https://lugares.inah.gob.mx/es/node/4674
+134,Museo de la Sierra de Oxolotán,Museo local,Tabasco,Tacotalpa,Centro,Álvaro Obregón,S/N,S/N,86890,abierto,https://lugares.inah.gob.mx/es/node/4286
+135,Museo de Sitio de Comalcalco,Museo de sitio arqueológico,Tabasco,Comalcalco,Ranchería Norte,Comalcalco-Paraíso Km. 1.5,S/N,S/N,86357,abierto,https://lugares.inah.gob.mx/es/node/4309
+136,Museo de Sitio de La Venta,Museo de sitio arqueológico,Tabasco,Huimanguillo,Centro,Carretera a Sancez Magallanes,S/N,S/N,86410,abierto,https://lugares.inah.gob.mx/es/node/4310
+137,Museo de Sitio de Pomoná,Museo de sitio arqueológico,Tabasco,Tenosique de Pino Suárez,Ejido Pomona 2da. Sección,Carretera Emiliano Zapata Tenosique - Escarcega Km. 45,S/N,S/N,86901,abierto,https://lugares.inah.gob.mx/es/node/4312
+138,Museo de la Cultura Huasteca,Museo local,Tamaulipas,Tampico,Obrera,Adolfo López Mateos,S/N,S/N,89050,abierto,https://lugares.inah.gob.mx/es/node/4287
+139,"Museo Regional de Tlaxcala, Ex convento de San Francisco",Museo regional,Tlaxcala,Tlaxcala,Centro,San Francisco,S/N,S/N,90000,abierto,https://lugares.inah.gob.mx/es/node/4257
+140,Museo de Sitio de Xochitécatl,Museo de sitio arqueológico,Tlaxcala,Nativitas,Comunidad de San Miguel Xochitecatitla,Xochiécatl,S/N,S/N,90712,abierto,https://lugares.inah.gob.mx/es/node/4316
+141,Museo de Sitio de Cacaxtla,Museo de sitio arqueológico,Tlaxcala,Nativitas,San Miguel del Milagro,Circuito Perimetral,S/N,S/N,90710,abierto,https://lugares.inah.gob.mx/es/node/4313
+142,Museo de Sitio de Ocotelulco,Museo de sitio arqueológico,Tlaxcala,Totolac,San Francisco Ocotelulco,Avenida Grecia,S/N,S/N,90165,abierto,https://lugares.inah.gob.mx/es/node/4314
+143,Museo de Sitio de Tecoaque,Museo de sitio arqueológico,Tlaxcala,Calpulalpan,San Marcos Guaquilpan,México - Veracruz KM. 33,136,S/N,90222,abierto,https://lugares.inah.gob.mx/es/node/4531
+144,Museo de Sitio de Tizatlán,Museo de sitio arqueológico,Tlaxcala,Tlaxcala,Centro,Xicoténcatl,S/N,S/N,90100,abierto,https://lugares.inah.gob.mx/es/node/4315
+145,Sala de Exposición de San Francisco Tepeyanco,Sala de exposiciones,Tlaxcala,Tepeyanco,Centro,Cuauhtémoc,15,S/N,90180,abierto,https://lugares.inah.gob.mx/es/node/4673
+146,Ex Convento de Nuesta Señora de las Nieves,Espacio interpretativo,Tlaxcala,Totolac,Atzinco,El Chamizal,S/N,S/N,90160,abierto,https://lugares.inah.gob.mx/es/node/5906
+147,Museo de Sitio de Tres Zapotes,Museo de sitio arqueológico,Veracruz,Santiago Tuxtla,Tres Zapotes,Estela Nuñez,S/N,S/N,95839,abierto,https://lugares.inah.gob.mx/es/node/4321
+148,Museo de Sitio Castillo de Teayo,Museo de sitio arqueológico,Veracruz,Castillo de Teayo,Centro,Plaza de La Pirámide,S/N,S/N,92940,abierto,https://lugares.inah.gob.mx/es/node/4317
+149,Museo de Sitio de San Lorenzo Tenochtitlán,Museo de sitio arqueológico,Veracruz,Texistepec,El Rubí,Cuauhtemoc esquina Zaragoza,S/N,S/N,93780,abierto,https://lugares.inah.gob.mx/es/node/4513
+150,Museo Baluarte de Santiago,Museo local,Veracruz,Veracruz,Centro,Francisco Canal,S/N,S/N,91700,cerrado,https://lugares.inah.gob.mx/es/node/4288
+151,Museo del Fuerte de San Juan de Ulúa,Museo local,Veracruz,Veracruz,Manuel Contreras,Pedro Sainz de Baranda,S/N,S/N,91891,abierto,https://lugares.inah.gob.mx/es/node/4290
+152,Museo Tuxteco,Museo local,Veracruz,Santiago Tuxtla,Centro,Circuito Ángel Carvajal,S/N,S/N,95830,abierto,https://lugares.inah.gob.mx/es/node/4291
+153,Museo Regional de Palmillas,Museo local,Veracruz,Yanga,Congregación de las Palmillas,Boca del Río - Córdoba Km. 18.7,50,S/N,94939,abierto,https://lugares.inah.gob.mx/es/node/4289
+154,Museo de Sitio de El Zapotal,Museo de sitio arqueológico,Veracruz,Ignacio de la Llave,El Zapotal,Ignacio de la Llave esquina Héroesde Chapultepec,S/N,S/N,95240,abierto,https://lugares.inah.gob.mx/es/node/4319
+155,Museo de Sitio de Cempoala,Museo de sitio arqueológico,Veracruz,Úrsulo Galván,Centro,Francisco del Paso y Troncoso,S/N,S/N,91960,abierto,https://lugares.inah.gob.mx/es/node/4318
+156,Museo de Sitio de Higueras,Museo de sitio arqueológico,Veracruz,Vega de Alatorre,Higuerillas,Carretera Las Higueras,S/N,S/N,93965,abierto,https://lugares.inah.gob.mx/es/node/4320
+157,Museo de Sitio de El Tajín,Museo de sitio arqueológico,Veracruz,Papantla,El Tajín,Carretera Poza Rica San Andrés km 16 esq. Calz. José García Payón,S/N,S/N,93479,abierto,https://lugares.inah.gob.mx/es/node/4512
+158,"Museo Regional de Yucatán, Palacio Cantón",Museo regional,Yucatán,Mérida,Centro Histórico,Paseo Montejo,485,S/N,97000,abierto,https://lugares.inah.gob.mx/es/node/4258
+159,"Pinacoteca del Estado, Juan Gamboa Guzmán",Museo local,Yucatán,Mérida,Centro Histórico,"Calle 57 A, Callejón del Congreso",499,S/N,97000,abierto,https://lugares.inah.gob.mx/es/node/4292
+160,Museo de Sitio de Uxmal,Museo de sitio arqueológico,Yucatán,Santa Elena,Uxmal,Merida - Campeche Km.78,S/N,S/N,97890,abierto,https://lugares.inah.gob.mx/es/node/4323
+161,Museo de Historia Ateneo Peninsular,Museo de sitio histórico,Yucatán,Mérida,Centro Histórico,Calle 60,502 b,S/N,97000,abierto,https://lugares.inah.gob.mx/es/node/6338
+162,Gran Museo de Chichén Itzá,Museo de sitio arqueológico,Yucatán,Tinum,Pisté,Carretera Mérida - Cancún K 120,S/N,S/N,97750,abierto,https://lugares.inah.gob.mx/es/node/6248
+163,Museo Arqueológico del Puuc,Museo de sitio arqueológico,Yucatán,Santa Elena,sin dato,Carretera Federal (Hopelchen-Uman),261,S/N,97894,abierto,https://lugares.inah.gob.mx/es/node/6816
+164,Museo de Sitio Ichkaantijoo,Museo de sitio arqueológico,Yucatán,Mérida,Comisaría de Chablekal,"Carretera Mérida - Motul, desvío a Carretera a Chablekal km 6.5",S/N,S/N,97310,abierto,https://lugares.inah.gob.mx/es/node/6821
+165,"Museo de Sitio de Alta Vista, Chalchihuites",Museo de sitio arqueológico,Zacatecas,Chalchihuites,Chalchihuites,Carretera a las Pilitas,S/N,S/N,99260,abierto,https://lugares.inah.gob.mx/es/node/4509
+166,"Museo de Guadalupe, Zacatecas",Museo regional,Zacatecas,Guadalupe,Centro,Jardín Juárez Oriente,S/N,S/N,98600,abierto,https://lugares.inah.gob.mx/es/node/4259
+167,Museo de Sitio de La Quemada,Museo de sitio arqueológico,Zacatecas,Villanueva,La Quemada,"México 54, km. 34",S/N,S/N,99500,abierto,https://lugares.inah.gob.mx/es/node/4671
